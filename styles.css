@@ -36,3 +36,8 @@ html{scrollbar-color:var(--blue) var(--cream);scrollbar-width:thin}
 @media(max-width:1050px){.hero-copy{padding-left:clamp(75px,9vw,110px)}.hero-copy h1{font-size:clamp(31px,3.6vw,40px)}.hero-art img.hero-portrait{left:-14%;width:118%}}
 @media(max-width:720px){.hero{display:block;min-height:0;padding-bottom:0}.hero-scene img{object-fit:fill}.hero-copy{padding:24px 12px 0}.hero-copy h1{font-size:clamp(28px,7vw,39px);line-height:1.4}.hero-copy .eyebrow{font-size:7px;white-space:normal;line-height:1.7}.hero-art{height:390px;min-height:0;margin-top:15px}.hero-art img.hero-portrait{left:16%;width:min(85%,390px);height:auto;max-height:100%;bottom:0}}
 @media(max-width:390px){.hero-art{height:330px}.hero-copy .eyebrow{font-size:6px}.hero-art img.hero-portrait{left:14%;width:88%}}
+
+/* Four featured projects and partner logos; preserve the original mobile layout. */
+@media(min-width:721px){.project-grid,.story-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.logo-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.project-card img{height:clamp(240px,24vw,380px)}}
+@media(max-width:720px){.logo-grid .logo-tile:last-child{grid-column:auto;width:auto;justify-self:stretch}}
+.nyc-project-image{display:flex;align-items:center;justify-content:center;min-height:240px;background:#eaefff;color:var(--blue);font:12px/1.8 var(--pixel);text-align:center;padding:24px}
