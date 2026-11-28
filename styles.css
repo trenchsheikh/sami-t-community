@@ -41,3 +41,5 @@ html{scrollbar-color:var(--blue) var(--cream);scrollbar-width:thin}
 @media(min-width:721px){.project-grid,.story-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.logo-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.project-card img{height:clamp(240px,24vw,380px)}}
 @media(max-width:720px){.logo-grid .logo-tile:last-child{grid-column:auto;width:auto;justify-self:stretch}}
 .nyc-project-image{display:flex;align-items:center;justify-content:center;min-height:240px;background:#eaefff;color:var(--blue);font:12px/1.8 var(--pixel);text-align:center;padding:24px}
+
+.nyc-project-image{padding:0;position:relative;min-height:0;height:220px;overflow:hidden}.nyc-project-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%}.nyc-project-image img[hidden],.nyc-project-image span[hidden]{display:none}@media(min-width:721px){.nyc-project-image{height:clamp(240px,24vw,380px)}}
