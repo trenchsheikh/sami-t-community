@@ -16,27 +16,44 @@
   <style>
     body {
       margin: 0 auto;
-      max-width: 660px;
-      padding: clamp(24px, 6vh, 72px) 22px 40px;
+      max-width: 1020px;
+      padding: clamp(20px, 5vh, 58px) 5vw 40px;
       background: white;
       color: black;
-      font: 18px/1.46 Georgia, "Times New Roman", serif;
+      font: 17px/1.42 Georgia, "Times New Roman", serif;
     }
     a { color: inherit; text-underline-offset: 3px; }
     a:hover, a:focus-visible { background: black; color: white; }
     a:focus-visible { outline: 2px solid black; outline-offset: 3px; }
     header { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-    h1 { font-size: clamp(34px, 7vw, 60px); letter-spacing: -.05em; line-height: 1; margin: 0 0 12px; }
-    .location, h2, dt, footer a { font: 14px/1.5 "Courier New", monospace; }
+    h1 { font-size: 36px; letter-spacing: -.04em; line-height: 1; margin: 0 0 10px; }
+    .location, h2, dt, nav, .posts { font: 14px/1.5 "Courier New", monospace; }
     .location { margin: 0; }
     h2 { font-weight: bold; text-transform: uppercase; letter-spacing: .1em; margin: 0 0 16px; }
-    section, footer { border-top: 1px solid; margin-top: 26px; padding-top: 20px; }
-    main > p { margin: 14px 0 0; }
-    dl { display: grid; grid-template-columns: max-content 1fr; gap: 15px 25px; margin: 0; }
-    dt { padding-top: 3px; }
+    .intro, footer { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .intro { margin: 12px 0 26px; }
+    .intro p, footer h2 { margin: 0; }
+    main { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 6%; }
+    section, footer { border-top: 1px solid; padding-top: 16px; }
+    dl { display: grid; grid-template-columns: max-content 1fr; gap: 13px 22px; margin: 0; }
+    dt { padding-top: 2px; }
     dd { margin: 0; }
-    footer nav { display: flex; flex-wrap: wrap; gap: 12px 22px; }
-    pre { margin: 0; font: bold 13px/1 monospace; white-space: pre; }
+    ul { margin: 0; padding: 0; list-style: none; }
+    li + li { margin-top: 13px; }
+    footer { margin-top: 30px; }
+    nav { display: flex; flex-wrap: wrap; gap: 12px 22px; }
+    pre { margin: 0; font: bold 9px/1 monospace; white-space: pre; }
+    @media (max-width: 760px) {
+      main { grid-template-columns: 1fr; }
+      .location { max-width: 25ch; font-size: 13px; }
+      .location span { display: block; }
+      .location b { display: none; }
+      header pre { font-size: clamp(7px, 2.2vw, 9px); }
+      h1 { font-size: 30px; }
+      dl { column-gap: 14px; }
+      footer { flex-direction: column; }
+      nav { gap: 12px 16px; }
+    }
     .screen { position: relative; display: inline-block; }
     .screen span { position: absolute; inset: 0; background: white; visibility: hidden; }
     @media (prefers-reduced-motion: no-preference) {
@@ -45,19 +62,13 @@
       .wink { animation: flash .28s 2.8s step-end; }
       @keyframes flash { from { visibility: visible; } to { visibility: hidden; } }
     }
-    @media (max-width: 520px) {
-      body { font-size: 17px; padding-inline: 18px; }
-      pre { font-size: clamp(8px, 2.5vw, 11px); }
-      dl { column-gap: 14px; }
-      footer nav { column-gap: 18px; }
-    }
   </style>
 </head>
 <body>
   <header>
     <div>
       <h1>Sami Tahir</h1>
-      <p class="location">London, UK</p>
+      <p class="location">London, UK <b>·</b> <span>53+ hackathons and counting</span></p>
     </div>
     <pre aria-hidden="true">      ______________
      /             /|
@@ -72,23 +83,45 @@
    /_/_/_/_/_/_/_/   _
   /____/_____/__/   (_)</pre>
   </header>
+  <div class="intro">
+    <p>I’m building <strong><a href="https://fhilo.io">Fhilo</a></strong> and researching <a href="https://fhilo.io/research">AI literacy, fluency and readiness</a>.</p>
+    <a class="posts" href="https://www.linkedin.com/in/samitahir1/recent-activity/all/">LinkedIn posts <span aria-hidden="true">↗</span></a>
+  </div>
   <main>
-    <p>I’m building <strong><a href="https://fhilo.io">Fhilo</a></strong>. I bring people together to build things with AI, then study what they can do on their own once the workshop is over.</p>
-    <p>I write about <a href="https://fhilo.io/research">AI literacy and readiness</a> and <a href="https://www.tiktok.com/@sxmi.ai">build live</a>, bugs and all.</p>
     <section>
-      <h2>Selected work</h2>
+      <h2>My journey</h2>
       <dl>
-        <dt>2026</dt>
-        <dd>I joined the advisory board of <a href="https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/platform-37-the-ai-exchange/">The AI Exchange</a>, Google DeepMind’s public space for AI in London.</dd>
-        <dt>2026</dt>
-        <dd>I led youth outreach for a London AI literacy pilot with Google DeepMind, BBC R&amp;D and the University of Cambridge. Nearly <strong>700 people applied in under 12 hours</strong> for 50 places.</dd>
-        <dt>2026</dt>
-        <dd>I led recruitment for a three-day AI residency in New York and co-delivered it with Google, BBC R&amp;D and Rhizome. We had <strong>145+ registrations</strong> for 50 places.</dd>
-        <dt>2025</dt>
-        <dd>I helped design <strong>The Camden Algorithm</strong> with Google, Havas and local groups. More than 240 young people joined us at Google’s London HQ.</dd>
-        <dt>2025</dt>
-        <dd>Of the 50+ hackathons I’ve entered, my favourite win was at Superteam UK with <strong>TrenchTrail</strong>. Five prototypes broke. I built the winning one in the last three hours.</dd>
+        <dt>Start</dt><dd>Delivered parcels for UPS.</dd>
+        <dt>2021</dt><dd>Interned at IBM.</dd>
+        <dt>Feb 2025</dt><dd>Taught computing at Salmons Brook School and built the curriculum from scratch.</dd>
+        <dt>Jun 2025</dt><dd>Joined <a href="https://www.linkedin.com/company/0em-labs">0em Labs</a> as a full-stack developer. Built early payments infrastructure for AI agents using x402.</dd>
+        <dt>Now</dt><dd>Founder of <a href="https://github.com/Fhilo-ai">Fhilo</a>. I build tools and run workshops to help people put AI to work.</dd>
       </dl>
+    </section>
+    <section>
+      <h2>Programmes</h2>
+      <ul>
+        <li><strong>Youth AI Literacy, London</strong> · Google DeepMind, BBC R&amp;D and the University of Cambridge.</li>
+        <li><strong>AI Urban Lab, London AI Campus</strong> · Designed assessments for a workshop co-created with Cambridge researchers.</li>
+        <li><strong>AI Readiness Residency, New York</strong> · Creative prototyping with Google, BBC R&amp;D and Rhizome.</li>
+        <li><strong>The Camden Algorithm</strong> · Co-designed an AI education event with Google, Havas and local organisations.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Highlights</h2>
+      <ul>
+        <li>Advisory board member at <a href="https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/platform-37-the-ai-exchange/">The AI Exchange</a>, Google DeepMind’s public space in London.</li>
+        <li>Won the top prize at a Superteam UK hackathon.</li>
+        <li>Placed third in the Zora track at Encode with <a href="https://github.com/limJhyeok/encode">ZORAK</a>.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Selected projects</h2>
+      <ul>
+        <li><a href="https://github.com/trenchsheikh/fhilo-agent">Fhilo Agent</a> · A WhatsApp assistant for our community.</li>
+        <li><a href="https://github.com/trenchsheikh/popthebubble-hackathon">Bubble</a> · Turns a photo of a restaurant menu into an interactive menu that answers diners’ questions.</li>
+        <li><a href="https://github.com/LeyansterFernandes/AutoPr">AutoPR</a> · A media reporting tool built with Gemini at the Machine Talents × Google hackathon.</li>
+      </ul>
     </section>
   </main>
   <footer>
