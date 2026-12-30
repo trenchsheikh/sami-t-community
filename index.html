@@ -20,29 +20,29 @@
       padding: clamp(20px, 5vh, 58px) 5vw 40px;
       background: white;
       color: black;
-      font: 17px/1.42 Georgia, "Times New Roman", serif;
+      font: 14px/1.5 "Courier New", monospace;
     }
     a { color: inherit; text-underline-offset: 3px; }
     a:hover, a:focus-visible { background: black; color: white; }
     a:focus-visible { outline: 2px solid black; outline-offset: 3px; }
     header { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
     h1 { font-size: 36px; letter-spacing: -.04em; line-height: 1; margin: 0 0 10px; }
-    .location, h2, dt, nav, .posts { font: 14px/1.5 "Courier New", monospace; }
     .location { margin: 0; }
-    h2 { font-weight: bold; text-transform: uppercase; letter-spacing: .1em; margin: 0 0 16px; }
+    h2 { font-size: inherit; font-weight: bold; text-transform: uppercase; letter-spacing: .1em; margin: 0 0 16px; }
     .intro, footer { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
     .intro { margin: 12px 0 26px; }
     .intro p, footer h2 { margin: 0; }
     main { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 6%; }
     section, footer { border-top: 1px solid; padding-top: 16px; }
-    dl { display: grid; grid-template-columns: max-content 1fr; gap: 13px 22px; margin: 0; }
-    dt { padding-top: 2px; }
-    dd { margin: 0; }
-    ul { margin: 0; padding: 0; list-style: none; }
-    li + li { margin-top: 13px; }
+
+
+
+    ul, ol { margin: 0; padding: 0; list-style: none; }
+    ol li + li { margin-top: 7px; }
+    ul li + li { margin-top: 13px; }
     footer { margin-top: 30px; }
     nav { display: flex; flex-wrap: wrap; gap: 12px 22px; }
-    pre { margin: 0; font: bold 9px/1 monospace; white-space: pre; }
+    pre { margin: 0; font: bold 9px/1 "Courier New", monospace; white-space: pre; }
     @media (max-width: 760px) {
       main { grid-template-columns: 1fr; }
       .location { max-width: 25ch; font-size: 13px; }
@@ -50,7 +50,7 @@
       .location b { display: none; }
       header pre { font-size: clamp(7px, 2.2vw, 9px); }
       h1 { font-size: 30px; }
-      dl { column-gap: 14px; }
+
       footer { flex-direction: column; }
       nav { gap: 12px 16px; }
     }
@@ -90,13 +90,18 @@
   <main>
     <section>
       <h2>My journey</h2>
-      <dl>
-        <dt>Start</dt><dd>Delivered parcels for UPS.</dd>
-        <dt>2021</dt><dd>Interned at IBM.</dd>
-        <dt>Feb 2025</dt><dd>Taught computing at Salmons Brook School and built the curriculum from scratch.</dd>
-        <dt>Jun 2025</dt><dd>Joined <a href="https://www.linkedin.com/company/0em-labs">0em Labs</a> as a full-stack developer. Built early payments infrastructure for AI agents using x402.</dd>
-        <dt>Now</dt><dd>Founder of <a href="https://github.com/Fhilo-ai">Fhilo</a>. I build tools and run workshops to help people put AI to work.</dd>
-      </dl>
+      <ol>
+        <li>Delivered parcels for UPS.</li>
+        <li>Interned at IBM.</li>
+        <li>Discovered AI.</li>
+        <li>Studied data science at Birkbeck, University of London.</li>
+        <li>Became a computer science teacher.</li>
+        <li>Redesigned the curriculum around AI.</li>
+        <li>Went full force into hackathons.</li>
+        <li>Joined <a href="https://www.linkedin.com/company/0em-labs">0em Labs</a> as a full-stack developer. Built early payments infrastructure for AI agents using x402.</li>
+        <li>Started running AI programmes in London and New York.</li>
+        <li>Founded <a href="https://github.com/Fhilo-ai">Fhilo</a>.</li>
+      </ol>
     </section>
     <section>
       <h2>Programmes</h2>
@@ -111,8 +116,8 @@
       <h2>Highlights</h2>
       <ul>
         <li>Advisory board member at <a href="https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/platform-37-the-ai-exchange/">The AI Exchange</a>, Google DeepMind’s public space in London.</li>
-        <li>Won the top prize at a Superteam UK hackathon.</li>
-        <li>Placed third in the Zora track at Encode with <a href="https://github.com/limJhyeok/encode">ZORAK</a>.</li>
+        <li>Selected as an Encode Club Hub Scholar.</li>
+        <li>Built <a href="https://github.com/trenchsheikh/asterdex-trading-bot">AsterDex</a>, a Telegram bot that handled over $1M in trading volume.</li>
       </ul>
     </section>
     <section>
